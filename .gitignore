@@ -187,3 +187,4 @@ app/
 *.3mf
 **/*.quarto_ipynb
 .remember
+
